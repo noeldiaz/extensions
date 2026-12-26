@@ -1,9 +1,7 @@
 # Moved
 
-The extensions now live in a private Dnetw repo, and their policies are public
-at <https://github.com/Dnetw/policies>
-(<https://dnetw.github.io/policies/>).
+The extensions' code now lives in a private Dnetw repo. This repo keeps only
+the privacy and security policy files, at the paths store listings link to
+(for example `refresher/PRIVACY.md`). Do not move or rename them.
 
-`refresher/PRIVACY.md` stays here only because Refresher's live Chrome Web
-Store listing links to it. It is removed once the listing points at
-<https://dnetw.github.io/policies/extensions/refresher/privacy.html>.
+The same policies are also kept at <https://github.com/Dnetw/policies>.
