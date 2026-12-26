@@ -91,4 +91,4 @@ Any changes will be reflected in this file with an updated date.
 ## Contact
 
 Questions about this policy: open an issue at
-<https://github.com/noeldiaz/chrome-extensions>.
+<https://github.com/noeldiaz/extensions>.

@@ -107,7 +107,7 @@ purpose; not used to determine creditworthiness / lending.
 **Privacy policy URL**
 
 ```
-https://github.com/noeldiaz/chrome-extensions/blob/main/picker/PRIVACY.md
+https://github.com/noeldiaz/extensions/blob/main/picker/PRIVACY.md
 ```
 
 ---

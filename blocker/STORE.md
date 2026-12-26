@@ -93,7 +93,7 @@ Blocker blocks navigation to any website that is not on a user-defined allowlist
 **Privacy policy URL**
 
 ```
-https://github.com/noeldiaz/chrome-extensions/blob/main/blocker/PRIVACY.md
+https://github.com/noeldiaz/extensions/blob/main/blocker/PRIVACY.md
 ```
 
 ---

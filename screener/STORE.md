@@ -103,7 +103,7 @@ creditworthiness/lending.
 **Privacy policy URL**
 
 ```
-https://github.com/noeldiaz/chrome-extensions/blob/main/screener/PRIVACY.md
+https://github.com/noeldiaz/extensions/blob/main/screener/PRIVACY.md
 ```
 
 ---
