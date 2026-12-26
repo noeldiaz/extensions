@@ -73,8 +73,11 @@ export async function options(p, app) {
     await confirm(false);
     await file("#importFile", data);
     fixture.fail.local = true;
+    el("#backupStatus").textContent = "";
     await confirm(true);
-    await wait();
+    // Keep writes failing until the restore has reported; a fixed tick let a
+    // slow restore succeed and reload the page under the next check.
+    await qa.until(() => el("#backupStatus").textContent, "restore failure reported");
     fixture.fail.local = false;
     check(!fixture.seed.local._restorePending, "no partial restore");
     const { localize } = await import("./i18n.js");
