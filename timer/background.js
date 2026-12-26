@@ -305,9 +305,8 @@ async function endMultiNow(id, expected) {
   // with its full duration. Skipping non-idle next rows preserves whatever
   // manual state the user set.
   const next = timers[idx + 1];
-  let chainedEndTime = 0;
   if (tim.linkedNext && next && next.status === "idle") {
-    chainedEndTime = Date.now() + (next.duration || 0);
+    const chainedEndTime = Date.now() + (next.duration || 0);
     updated[idx + 1] = { ...next, status: "running", endTime: chainedEndTime, remaining: next.duration || 0 };
   }
   await commit({ timers: updated });

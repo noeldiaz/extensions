@@ -105,7 +105,7 @@ chrome.webNavigation.onBeforeNavigate.addListener(async (details) => {
 async function sweepOpenTabs(owner) {
   const { blocking, allowed } = await state();
   if (!blocking) return;
-  let tabs = [];
+  let tabs;
   try {
     tabs = await chrome.tabs.query({});
   } catch {

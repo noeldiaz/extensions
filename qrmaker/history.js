@@ -138,7 +138,7 @@ function showEmpty() {
 }
 
 async function render() {
-  let items = [];
+  let items;
   try {
     items = await getHistory();
   } catch (e) {

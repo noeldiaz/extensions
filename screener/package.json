@@ -11,9 +11,9 @@
     "vendor:konva": "cp node_modules/konva/konva.min.js vendor/konva.min.js"
   },
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
+    "@eslint/js": "^10.0.1",
     "@tailwindcss/cli": "^4.0.0",
-    "eslint": "^9.0.0",
+    "eslint": "^10.17.0",
     "globals": "^15.0.0",
     "konva": "^10.3.0",
     "tailwindcss": "^4.0.0"
