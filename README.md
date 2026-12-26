@@ -6,7 +6,7 @@ Manifest V3 extension with its own manifest, build, version, and tests.
 ## Layout
 
 ```
-chrome-extensions/
+extensions/
   refresher/        Periodic tab refresher (MV3)
   screener/         Screenshot capture, annotate, and ticket submit (MV3)
   qrmaker/          QR code for the active tab's URL (MV3)

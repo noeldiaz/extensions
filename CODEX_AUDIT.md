@@ -184,7 +184,7 @@ Preserve the local-first design, explicit host prompts, limited roaming key sets
 
 ## 2. Scope and system map
 
-**Baseline.** Repository root `/Users/noel/Code/chrome-extensions`, branch `main` one commit ahead of the locally recorded origin/main, HEAD `48bd9431153995761ac6240919127010c4981f08`. Included the only tracked modification, `refresher/background.js` blob `b6e8be80d27ea380e015420dacb2fb0999bd3648`, adding immediate first activation and statistics. No untracked source or prior root audit at start. No AGENTS.md discovered. Ignored dist, installed modules, screenshots and operator assets were considered separately from shipping source. No Git remote or deployment state was queried.
+**Baseline.** Repository root `/Users/noel/Code/extensions`, branch `main` one commit ahead of the locally recorded origin/main, HEAD `48bd9431153995761ac6240919127010c4981f08`. Included the only tracked modification, `refresher/background.js` blob `b6e8be80d27ea380e015420dacb2fb0999bd3648`, adding immediate first activation and statistics. No untracked source or prior root audit at start. No AGENTS.md discovered. Ignored dist, installed modules, screenshots and operator assets were considered separately from shipping source. No Git remote or deployment state was queried.
 
 **Runtime.** Darwin 27.2.0 arm64, Node 22.23.5, npm 10.9.9, Python 3.15.2 for isolated inventory and checks. All installed direct versions matched their locks. Tailwind CSS and CLI 4.3.0, ESLint and @eslint/js 9.39.4, globals 15.15.0. QRmaker bundles jsqr 1.4.0 and qr-code-styling 1.9.2. Screener bundles Konva 10.3.0. Vendored bytes matched installed files. Picker’s generated palette matched its generator. Blocker’s ICANN-only suffix data ships from source, no upstream refresh attempted.
 
